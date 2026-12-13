@@ -50,7 +50,7 @@ The first refresh starts right away and takes about a minute. After that it runs
 
 ## Who is in the bet
 
-The app starts by greying out managers whose Yahoo nickname contains Jen, Mike, Stephen or Alicia.
+The app starts by greying out managers whose Yahoo nickname contains Jen, Jennifer, Mike, Michael, Stephen or Alicia.
 Yahoo nicknames can be hidden or spelled differently, so check the **Who is in the bet** list on
 the admin page after the first refresh and fix any ticks there. Saved ticks override the name list.
 
@@ -78,5 +78,5 @@ that could not be matched to NFL data. `fly logs` has the full detail.
 | `YAHOO_LEAGUE_ID` | 746192 | The league |
 | `YAHOO_REDIRECT_URI` | https://localhost:8080 | Must match the Yahoo app exactly |
 | `REFRESH_HOURS` | 6 | Hours between automatic refreshes |
-| `NOT_IN_BET` | Jen,Mike,Stephen,Alicia | Starting list of managers to grey out |
+| `NOT_IN_BET` | Jen,Jennifer,Mike,Michael,Stephen,Alicia | Starting list of managers to grey out |
 | `LAST_WEEK` | 17 | Used only if Yahoo does not report the league's last week |

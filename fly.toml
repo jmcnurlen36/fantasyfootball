@@ -10,7 +10,7 @@ primary_region = 'ewr'
 
 [env]
   DATA_DIR = '/data'
-  NOT_IN_BET = 'Jen,Mike,Stephen,Alicia'
+  NOT_IN_BET = 'Jen,Jennifer,Mike,Michael,Stephen,Alicia'
   REFRESH_HOURS = '6'
   YAHOO_LEAGUE_ID = '746192'
   YAHOO_REDIRECT_URI = 'https://localhost:8080'
