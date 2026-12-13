@@ -18,4 +18,4 @@ LAST_WEEK_FALLBACK = int(os.environ.get("LAST_WEEK", "17"))
 # First names of managers who are not part of the bet. They stay on the page, greyed out.
 # This is only the starting point: the admin page has a checkbox per manager that overrides it.
 NOT_IN_BET = [n.strip().lower() for n in
-              os.environ.get("NOT_IN_BET", "Jen,Mike,Stephen,Alicia").split(",") if n.strip()]
+              os.environ.get("NOT_IN_BET", "Jen,Jennifer,Mike,Michael,Stephen,Alicia").split(",") if n.strip()]

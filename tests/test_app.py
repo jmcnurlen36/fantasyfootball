@@ -206,3 +206,9 @@ def test_pages_render(app_data):
         assert len(db.get("out_of_bet")) == 3
     finally:
         config.ADMIN_PASSWORD = ""
+
+
+def test_full_first_names_are_out_of_bet(app_data):
+    teams = [{"team_key": k, "manager": name} for k, name in
+             [("1", "Michael"), ("2", "Jennifer S"), ("3", "Mike"), ("4", "Jen"), ("5", "Joanna")]]
+    assert report.out_of_bet(teams) == {"1", "2", "3", "4"}
